@@ -1,0 +1,17 @@
+{
+  "full_name": "string",
+  "contact_info": {
+    "email": "string",
+    "phone": "string",
+    "current_location": "string"
+  },
+  "total_years_exp": "integer",
+  "top_skills": ["string"],
+  "current_role": {
+    "title": "string",
+    "company": "string"
+  },
+  "domain_expertise": ["string"],
+  "certifications": ["string"],
+  "key_achievements": ["string"]
+}

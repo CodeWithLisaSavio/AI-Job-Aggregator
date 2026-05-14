@@ -1,0 +1,11 @@
+streamlit==1.57.0
+pandas==2.2.3
+Pillow==11.3.0
+portalocker==3.2.0
+python-dotenv==1.2.2
+streamlit_option_menu==0.4.0
+pdfplumber==0.11.9
+google-genai==1.62.0
+chromadb==1.5.5
+jsonschema==4.23.0
+protobuf==6.30.2

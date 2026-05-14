@@ -1,0 +1,3126 @@
+[
+  {
+    "job_id": "JOB-0001",
+    "portal": "Internshala",
+    "title": "Data Analytics",
+    "hierarchy": "Principal",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Confluence",
+        "Prompt Engineering",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "Atlassian ACP"
+      ],
+      "min_experience_years": 11,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Principal Data Analytics, you will be responsible for the end-to-end lifecycle of products powered by Python, Confluence, Prompt Engineering. Leveraging your 11 years of expertise and Atlassian ACP background, you will design robust systems using Full Stack Java. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Confluence to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 2800000
+    },
+    "date_posted": "2026-03-26"
+  },
+  {
+    "job_id": "JOB-0002",
+    "portal": "Internshala",
+    "title": "Release Lead",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Gemini",
+        "SQL",
+        "Confluence",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP",
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 9,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Junior Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Microservices, Gemini, SQL. Leveraging your 9 years of expertise and Atlassian ACP background, you will design robust systems using Agentic AI. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Gemini to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-20"
+  },
+  {
+    "job_id": "JOB-0003",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Junior",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "Microservices",
+        "Python",
+        "AI"
+      ],
+      "certifications": [
+        "PCEP"
+      ],
+      "min_experience_years": 1,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Junior Software Engineer in the Cybersecurity sector, you will spearhead the integration of Jira, Microservices, Python into our core ecosystem. With 1 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PCEP benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Cybersecurity-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3600000
+    },
+    "date_posted": "2026-03-28"
+  },
+  {
+    "job_id": "JOB-0004",
+    "portal": "LinkedIn",
+    "title": "Data Analytics",
+    "hierarchy": "Manager",
+    "industry": "E-commerce",
+    "company": "E-commerce Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "AI",
+        "Python"
+      ],
+      "certifications": [
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 4,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Manager Data Analytics in the E-commerce sector, you will spearhead the integration of Microservices, AI, Python into our core ecosystem. With 4 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with AWS Solutions Architect benchmarks. You will collaborate with cross-functional teams to deploy Python frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0005",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Manager",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangGraph",
+        "SQL",
+        "Jira"
+      ],
+      "certifications": [
+        "Atlassian ACP"
+      ],
+      "min_experience_years": 5,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Manager Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by LangGraph, SQL, Jira. Leveraging your 5 years of expertise and Atlassian ACP background, you will design robust systems using Jira. You are expected to drive innovation through LangGraph, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-12"
+  },
+  {
+    "job_id": "JOB-0006",
+    "portal": "Internshala",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Lead",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Microservices",
+        "Confluence",
+        "SQL"
+      ],
+      "certifications": [
+        "LLM App Dev"
+      ],
+      "min_experience_years": 2,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Lead Sr. Software Developer, you will be responsible for the end-to-end lifecycle of products powered by LangChain, Microservices, Confluence. Leveraging your 2 years of expertise and LLM App Dev background, you will design robust systems using SQL. You are expected to drive innovation through LangChain, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 2600000
+    },
+    "date_posted": "2026-03-21"
+  },
+  {
+    "job_id": "JOB-0007",
+    "portal": "Naukri",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "SQL",
+        "LangGraph",
+        "Full Stack Java"
+      ],
+      "certifications": [],
+      "min_experience_years": 5,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Junior Sr. Software Developer in the Automotive sector, you will spearhead the integration of Microservices, SQL, LangGraph into our core ecosystem. With 5 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy Full Stack Java frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Automotive-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 2600000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0008",
+    "portal": "Internshala",
+    "title": "Release Lead",
+    "hierarchy": "Senior",
+    "industry": "Fintech",
+    "company": "Fintech Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Confluence",
+        "Full Stack Java",
+        "Prompt Engineering",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 13,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Senior Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Confluence, Full Stack Java, Prompt Engineering. Leveraging your 13 years of expertise and PMP background, you will design robust systems using LangGraph. You are expected to drive innovation through Confluence, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Full Stack Java to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-25"
+  },
+  {
+    "job_id": "JOB-0009",
+    "portal": "Naukri",
+    "title": "Scrum Master",
+    "hierarchy": "Manager",
+    "industry": "Fintech",
+    "company": "Fintech Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "Playwright",
+        "AI"
+      ],
+      "certifications": [
+        "OCP Java"
+      ],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Manager Scrum Master in the Fintech sector, you will spearhead the integration of Full Stack Java, Playwright, AI into our core ecosystem. With 1 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with OCP Java benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Full Stack Java will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 2300000
+    },
+    "date_posted": "2026-03-10"
+  },
+  {
+    "job_id": "JOB-0010",
+    "portal": "LinkedIn",
+    "title": "Release Lead",
+    "hierarchy": "Senior",
+    "industry": "Fintech",
+    "company": "Fintech Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "AI",
+        "LangChain",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 7,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Senior Release Lead in the Fintech sector, you will spearhead the integration of Jira, AI, LangChain into our core ecosystem. With 7 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy LangGraph frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-09"
+  },
+  {
+    "job_id": "JOB-0011",
+    "portal": "Naukri",
+    "title": "DevOps",
+    "hierarchy": "Manager",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "SQL",
+        "Jira",
+        "Confluence"
+      ],
+      "certifications": [
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 10,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our E-commerce division as a Manager DevOps, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, SQL, Jira. Leveraging your 10 years of expertise and Oracle SQL Associate background, you will design robust systems using Confluence. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the E-commerce market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2400000
+    },
+    "date_posted": "2026-03-15"
+  },
+  {
+    "job_id": "JOB-0012",
+    "portal": "Internshala",
+    "title": "Technical Lead",
+    "hierarchy": "Principal",
+    "industry": "EdTech",
+    "company": "EdTech Global",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Agentic AI",
+        "AI",
+        "Full Stack Java",
+        "Confluence"
+      ],
+      "certifications": [
+        "LangChain Developer",
+        "PMP",
+        "Oracle DBA"
+      ],
+      "min_experience_years": 11,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Technical Lead in the EdTech sector, you will spearhead the integration of Oracle Database, Agentic AI, AI into our core ecosystem. With 11 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Developer benchmarks. You will collaborate with cross-functional teams to deploy Confluence frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Oracle Database will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-17"
+  },
+  {
+    "job_id": "JOB-0013",
+    "portal": "Indeed",
+    "title": "Release Lead",
+    "hierarchy": "Manager",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Microservices",
+        "Jira"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP",
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Manager Release Lead, you will be responsible for the end-to-end lifecycle of products powered by LangChain, Microservices, Jira. Leveraging your 1 years of expertise and Atlassian ACP background, you will design robust systems using Jira. You are expected to drive innovation through LangChain, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 3900000
+    },
+    "date_posted": "2026-03-27"
+  },
+  {
+    "job_id": "JOB-0014",
+    "portal": "Internshala",
+    "title": "QA Lead",
+    "hierarchy": "Principal",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Gemini",
+        "Confluence"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 11,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal QA Lead in the EdTech sector, you will spearhead the integration of Agentic AI, Gemini, Confluence into our core ecosystem. With 11 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Confluence frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Agentic AI will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1200000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-27"
+  },
+  {
+    "job_id": "JOB-0015",
+    "portal": "Indeed",
+    "title": "Scrum Master",
+    "hierarchy": "Lead",
+    "industry": "Healthcare",
+    "company": "Healthcare Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Jira",
+        "Gemini",
+        "AI"
+      ],
+      "certifications": [],
+      "min_experience_years": 2,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead Scrum Master in the Healthcare sector, you will spearhead the integration of Prompt Engineering, Jira, Gemini into our core ecosystem. With 2 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-19"
+  },
+  {
+    "job_id": "JOB-0016",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Senior",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Full Stack Java",
+        "Python",
+        "Playwright",
+        "Oracle Database"
+      ],
+      "certifications": [
+        "PCEP"
+      ],
+      "min_experience_years": 7,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior Software Engineer in the E-commerce sector, you will spearhead the integration of Microservices, Full Stack Java, Python into our core ecosystem. With 7 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PCEP benchmarks. You will collaborate with cross-functional teams to deploy Oracle Database frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 700000,
+      "max": 1900000
+    },
+    "date_posted": "2026-04-07"
+  },
+  {
+    "job_id": "JOB-0017",
+    "portal": "Indeed",
+    "title": "Software Engineer",
+    "hierarchy": "Lead",
+    "industry": "Fintech",
+    "company": "Fintech Global",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Full Stack Java",
+        "Gemini",
+        "AI",
+        "Oracle Database"
+      ],
+      "certifications": [],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Lead Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Full Stack Java, Gemini. Leveraging your 1 years of expertise and relevant industry standards background, you will design robust systems using Oracle Database. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Full Stack Java to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2500000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0018",
+    "portal": "LinkedIn",
+    "title": "QA Tester",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "SQL",
+        "Jira",
+        "LangChain",
+        "AI"
+      ],
+      "certifications": [
+        "IBM Generative AI",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 15,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Associate QA Tester in the EdTech sector, you will spearhead the integration of Oracle Database, SQL, Jira into our core ecosystem. With 15 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with IBM Generative AI benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Oracle Database will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 1700000
+    },
+    "date_posted": "2026-03-14"
+  },
+  {
+    "job_id": "JOB-0019",
+    "portal": "Indeed",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "LangChain",
+        "AI",
+        "Python",
+        "Microservices"
+      ],
+      "certifications": [
+        "IBM Generative AI"
+      ],
+      "min_experience_years": 15,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Associate Sr. Software Developer, you will be responsible for the end-to-end lifecycle of products powered by Full Stack Java, LangChain, AI. Leveraging your 15 years of expertise and IBM Generative AI background, you will design robust systems using Microservices. You are expected to drive innovation through Full Stack Java, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangChain to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-21"
+  },
+  {
+    "job_id": "JOB-0020",
+    "portal": "Internshala",
+    "title": "QA Lead",
+    "hierarchy": "Lead",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Oracle Database",
+        "LangChain",
+        "Jira"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP"
+      ],
+      "min_experience_years": 14,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead QA Lead in the Automotive sector, you will spearhead the integration of Playwright, Oracle Database, LangChain into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy Jira frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Automotive-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Playwright will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-23"
+  },
+  {
+    "job_id": "JOB-0021",
+    "portal": "Indeed",
+    "title": "QA Tester",
+    "hierarchy": "Senior",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "AI",
+        "SQL"
+      ],
+      "certifications": [],
+      "min_experience_years": 12,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior QA Tester in the EdTech sector, you will spearhead the integration of Prompt Engineering, AI, SQL into our core ecosystem. With 12 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy SQL frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 3600000
+    },
+    "date_posted": "2026-04-04"
+  },
+  {
+    "job_id": "JOB-0022",
+    "portal": "LinkedIn",
+    "title": "Software Engineer",
+    "hierarchy": "Senior",
+    "industry": "Healthcare",
+    "company": "Healthcare Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Jira",
+        "AI",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "LangChain Developer"
+      ],
+      "min_experience_years": 6,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Senior Software Engineer in the Healthcare sector, you will spearhead the integration of Prompt Engineering, Jira, AI into our core ecosystem. With 6 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Developer benchmarks. You will collaborate with cross-functional teams to deploy Agentic AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3800000
+    },
+    "date_posted": "2026-03-23"
+  },
+  {
+    "job_id": "JOB-0023",
+    "portal": "LinkedIn",
+    "title": "Technical Architect",
+    "hierarchy": "Senior",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Prompt Engineering",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP",
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 3,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior Technical Architect in the Healthcare sector, you will spearhead the integration of LangChain, Prompt Engineering, LangGraph into our core ecosystem. With 3 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy LangGraph frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in LangChain will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 2900000
+    },
+    "date_posted": "2026-03-21"
+  },
+  {
+    "job_id": "JOB-0024",
+    "portal": "LinkedIn",
+    "title": "Software Engineer",
+    "hierarchy": "Manager",
+    "industry": "Fintech",
+    "company": "Fintech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Playwright",
+        "LangGraph",
+        "SQL",
+        "Oracle Database"
+      ],
+      "certifications": [
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 6,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Manager Software Engineer in the Fintech sector, you will spearhead the integration of Microservices, Playwright, LangGraph into our core ecosystem. With 6 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with AWS Solutions Architect benchmarks. You will collaborate with cross-functional teams to deploy Oracle Database frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1200000,
+      "max": 3100000
+    },
+    "date_posted": "2026-03-15"
+  },
+  {
+    "job_id": "JOB-0025",
+    "portal": "LinkedIn",
+    "title": "QA Tester",
+    "hierarchy": "Lead",
+    "industry": "E-commerce",
+    "company": "E-commerce Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Full Stack Java",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "LLM App Dev"
+      ],
+      "min_experience_years": 5,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our E-commerce division as a Lead QA Tester, you will be responsible for the end-to-end lifecycle of products powered by LangChain, Full Stack Java, Agentic AI. Leveraging your 5 years of expertise and LLM App Dev background, you will design robust systems using Agentic AI. You are expected to drive innovation through LangChain, ensuring all deliverables meet the rigorous quality standards of the E-commerce market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Full Stack Java to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 2400000
+    },
+    "date_posted": "2026-03-11"
+  },
+  {
+    "job_id": "JOB-0026",
+    "portal": "Naukri",
+    "title": "QA Tester",
+    "hierarchy": "Principal",
+    "industry": "Fintech",
+    "company": "Fintech Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Confluence",
+        "LangGraph",
+        "AI"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "IBM Generative AI"
+      ],
+      "min_experience_years": 13,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal QA Tester in the Fintech sector, you will spearhead the integration of Confluence, LangGraph, AI into our core ecosystem. With 13 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Confluence will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 1800000
+    },
+    "date_posted": "2026-04-05"
+  },
+  {
+    "job_id": "JOB-0027",
+    "portal": "Internshala",
+    "title": "Data Analytics",
+    "hierarchy": "Principal",
+    "industry": "EdTech",
+    "company": "EdTech Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Microservices",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "LLM App Dev"
+      ],
+      "min_experience_years": 6,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Data Analytics in the EdTech sector, you will spearhead the integration of LangChain, Microservices, Agentic AI into our core ecosystem. With 6 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LLM App Dev benchmarks. You will collaborate with cross-functional teams to deploy Agentic AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in LangChain will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 1700000
+    },
+    "date_posted": "2026-04-01"
+  },
+  {
+    "job_id": "JOB-0028",
+    "portal": "Internshala",
+    "title": "Technical Architect",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "Oracle Database",
+        "Playwright",
+        "Microservices"
+      ],
+      "certifications": [
+        "PMP",
+        "Spring Certified",
+        "Oracle DBA"
+      ],
+      "min_experience_years": 14,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate Technical Architect in the EdTech sector, you will spearhead the integration of Full Stack Java, Oracle Database, Playwright into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Microservices frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Full Stack Java will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 2800000
+    },
+    "date_posted": "2026-03-30"
+  },
+  {
+    "job_id": "JOB-0029",
+    "portal": "Naukri",
+    "title": "QA Lead",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Python",
+        "Microservices"
+      ],
+      "certifications": [
+        "PCEP",
+        "PMP"
+      ],
+      "min_experience_years": 8,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Associate QA Lead, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Python, Microservices. Leveraging your 8 years of expertise and PCEP background, you will design robust systems using Microservices. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Python to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 1600000
+    },
+    "date_posted": "2026-04-08"
+  },
+  {
+    "job_id": "JOB-0030",
+    "portal": "Naukri",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "SQL",
+        "Gemini",
+        "Confluence",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 5,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Associate Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by Microservices, SQL, Gemini. Leveraging your 5 years of expertise and Atlassian ACP background, you will design robust systems using Full Stack Java. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 1700000
+    },
+    "date_posted": "2026-03-25"
+  },
+  {
+    "job_id": "JOB-0031",
+    "portal": "LinkedIn",
+    "title": "QA Tester",
+    "hierarchy": "Lead",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Jira",
+        "Confluence"
+      ],
+      "certifications": [],
+      "min_experience_years": 14,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Lead QA Tester in the Healthcare sector, you will spearhead the integration of Agentic AI, Jira, Confluence into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy Confluence frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Agentic AI will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 2600000
+    },
+    "date_posted": "2026-03-20"
+  },
+  {
+    "job_id": "JOB-0032",
+    "portal": "Naukri",
+    "title": "Technical Lead",
+    "hierarchy": "Junior",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Agentic AI",
+        "LangGraph",
+        "Jira"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP",
+        "Oracle DBA",
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 12,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our E-commerce division as a Junior Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, Agentic AI, LangGraph. Leveraging your 12 years of expertise and Atlassian ACP background, you will design robust systems using Jira. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the E-commerce market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Agentic AI to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3000000
+    },
+    "date_posted": "2026-04-04"
+  },
+  {
+    "job_id": "JOB-0033",
+    "portal": "LinkedIn",
+    "title": "Technical Lead",
+    "hierarchy": "Principal",
+    "industry": "Fintech",
+    "company": "Fintech Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "LangGraph",
+        "LangChain"
+      ],
+      "certifications": [
+        "PMP",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 10,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Principal Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Microservices, LangGraph, LangChain. Leveraging your 10 years of expertise and PMP background, you will design robust systems using LangChain. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangGraph to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 700000,
+      "max": 3800000
+    },
+    "date_posted": "2026-04-08"
+  },
+  {
+    "job_id": "JOB-0034",
+    "portal": "LinkedIn",
+    "title": "Technical Architect",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Confluence",
+        "Prompt Engineering",
+        "Python",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP",
+        "Prompt Specialist",
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 6,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead Technical Architect in the EdTech sector, you will spearhead the integration of Confluence, Prompt Engineering, Python into our core ecosystem. With 6 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy LangGraph frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Confluence will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-13"
+  },
+  {
+    "job_id": "JOB-0035",
+    "portal": "Internshala",
+    "title": "DevOps",
+    "hierarchy": "Manager",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Python",
+        "Confluence",
+        "LangGraph",
+        "Jira"
+      ],
+      "certifications": [
+        "PCAP",
+        "LangChain Specialist",
+        "Atlassian ACP"
+      ],
+      "min_experience_years": 15,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Manager DevOps, you will be responsible for the end-to-end lifecycle of products powered by Microservices, Python, Confluence. Leveraging your 15 years of expertise and PCAP background, you will design robust systems using Jira. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Python to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-26"
+  },
+  {
+    "job_id": "JOB-0036",
+    "portal": "Internshala",
+    "title": "DevOps",
+    "hierarchy": "Associate",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "LangChain",
+        "LangGraph",
+        "Agentic AI",
+        "Oracle Database"
+      ],
+      "certifications": [
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 1,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate DevOps in the E-commerce sector, you will spearhead the integration of Microservices, LangChain, LangGraph into our core ecosystem. With 1 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Specialist benchmarks. You will collaborate with cross-functional teams to deploy Oracle Database frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-15"
+  },
+  {
+    "job_id": "JOB-0037",
+    "portal": "Indeed",
+    "title": "DevOps",
+    "hierarchy": "Manager",
+    "industry": "Fintech",
+    "company": "Fintech Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Playwright",
+        "Prompt Engineering",
+        "SQL"
+      ],
+      "certifications": [
+        "Oracle DBA",
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 2,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Manager DevOps, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, Playwright, Prompt Engineering. Leveraging your 2 years of expertise and Oracle DBA background, you will design robust systems using SQL. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Playwright to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 2700000
+    },
+    "date_posted": "2026-03-23"
+  },
+  {
+    "job_id": "JOB-0038",
+    "portal": "LinkedIn",
+    "title": "Technical Lead",
+    "hierarchy": "Lead",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangGraph",
+        "SQL",
+        "Prompt Engineering",
+        "LangChain"
+      ],
+      "certifications": [
+        "PMP",
+        "Prompt Specialist"
+      ],
+      "min_experience_years": 2,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Lead Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by LangGraph, SQL, Prompt Engineering. Leveraging your 2 years of expertise and PMP background, you will design robust systems using LangChain. You are expected to drive innovation through LangGraph, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 2700000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0039",
+    "portal": "Indeed",
+    "title": "QA Tester",
+    "hierarchy": "Manager",
+    "industry": "EdTech",
+    "company": "EdTech Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Microservices",
+        "SQL",
+        "Oracle Database"
+      ],
+      "certifications": [],
+      "min_experience_years": 11,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Manager QA Tester, you will be responsible for the end-to-end lifecycle of products powered by Python, Microservices, SQL. Leveraging your 11 years of expertise and relevant industry standards background, you will design robust systems using Oracle Database. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 700000,
+      "max": 3100000
+    },
+    "date_posted": "2026-03-09"
+  },
+  {
+    "job_id": "JOB-0040",
+    "portal": "LinkedIn",
+    "title": "Scrum Master",
+    "hierarchy": "Lead",
+    "industry": "Fintech",
+    "company": "Fintech Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "AI",
+        "Python"
+      ],
+      "certifications": [],
+      "min_experience_years": 11,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Lead Scrum Master, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, AI, Python. Leveraging your 11 years of expertise and relevant industry standards background, you will design robust systems using Python. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize AI to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 700000,
+      "max": 1300000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0041",
+    "portal": "Naukri",
+    "title": "QA Tester",
+    "hierarchy": "Junior",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "LangChain",
+        "Oracle Database",
+        "AI",
+        "SQL"
+      ],
+      "certifications": [
+        "LLM App Dev"
+      ],
+      "min_experience_years": 13,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Junior QA Tester, you will be responsible for the end-to-end lifecycle of products powered by Microservices, LangChain, Oracle Database. Leveraging your 13 years of expertise and LLM App Dev background, you will design robust systems using SQL. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangChain to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 2200000
+    },
+    "date_posted": "2026-04-06"
+  },
+  {
+    "job_id": "JOB-0042",
+    "portal": "LinkedIn",
+    "title": "QA Lead",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Confluence",
+        "LangChain",
+        "Jira"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 14,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Associate QA Lead in the EdTech sector, you will spearhead the integration of Playwright, Confluence, LangChain into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Jira frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Playwright will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 1900000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0043",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "Playwright",
+        "Prompt Engineering"
+      ],
+      "certifications": [],
+      "min_experience_years": 8,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Lead Software Engineer in the EdTech sector, you will spearhead the integration of Jira, Playwright, Prompt Engineering into our core ecosystem. With 8 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy Prompt Engineering frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-14"
+  },
+  {
+    "job_id": "JOB-0044",
+    "portal": "LinkedIn",
+    "title": "Technical Architect",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "Confluence",
+        "Prompt Engineering",
+        "AI"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 8,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Junior Technical Architect, you will be responsible for the end-to-end lifecycle of products powered by Jira, Confluence, Prompt Engineering. Leveraging your 8 years of expertise and PMP background, you will design robust systems using AI. You are expected to drive innovation through Jira, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Confluence to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-31"
+  },
+  {
+    "job_id": "JOB-0045",
+    "portal": "Indeed",
+    "title": "QA Tester",
+    "hierarchy": "Associate",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "SQL",
+        "Microservices",
+        "Jira",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 5,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Associate QA Tester, you will be responsible for the end-to-end lifecycle of products powered by Playwright, SQL, Microservices. Leveraging your 5 years of expertise and AWS Solutions Architect background, you will design robust systems using Full Stack Java. You are expected to drive innovation through Playwright, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-28"
+  },
+  {
+    "job_id": "JOB-0046",
+    "portal": "LinkedIn",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Senior",
+    "industry": "EdTech",
+    "company": "EdTech Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Gemini",
+        "AI",
+        "Confluence",
+        "LangChain"
+      ],
+      "certifications": [
+        "IBM Generative AI",
+        "Google AI Professional"
+      ],
+      "min_experience_years": 2,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Senior Sr. Software Developer, you will be responsible for the end-to-end lifecycle of products powered by Gemini, AI, Confluence. Leveraging your 2 years of expertise and IBM Generative AI background, you will design robust systems using LangChain. You are expected to drive innovation through Gemini, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize AI to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 700000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-29"
+  },
+  {
+    "job_id": "JOB-0047",
+    "portal": "LinkedIn",
+    "title": "Data Analytics",
+    "hierarchy": "Junior",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "LangChain",
+        "AI",
+        "Playwright"
+      ],
+      "certifications": [],
+      "min_experience_years": 11,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Junior Data Analytics in the Cybersecurity sector, you will spearhead the integration of Jira, LangChain, AI into our core ecosystem. With 11 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy Playwright frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Cybersecurity-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 1300000
+    },
+    "date_posted": "2026-03-25"
+  },
+  {
+    "job_id": "JOB-0048",
+    "portal": "LinkedIn",
+    "title": "Technical Lead",
+    "hierarchy": "Senior",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Jira",
+        "AI",
+        "Agentic AI",
+        "SQL"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 15,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Senior Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, Jira, AI. Leveraging your 15 years of expertise and PMP background, you will design robust systems using SQL. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Jira to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3600000
+    },
+    "date_posted": "2026-03-09"
+  },
+  {
+    "job_id": "JOB-0049",
+    "portal": "Naukri",
+    "title": "Data Analytics",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Confluence",
+        "LangGraph",
+        "Prompt Engineering"
+      ],
+      "certifications": [
+        "LangChain Developer"
+      ],
+      "min_experience_years": 11,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Lead Data Analytics, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Confluence, LangGraph. Leveraging your 11 years of expertise and LangChain Developer background, you will design robust systems using Prompt Engineering. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Confluence to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 3300000
+    },
+    "date_posted": "2026-03-30"
+  },
+  {
+    "job_id": "JOB-0050",
+    "portal": "Internshala",
+    "title": "QA Tester",
+    "hierarchy": "Principal",
+    "industry": "E-commerce",
+    "company": "E-commerce Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "SQL",
+        "Confluence",
+        "Gemini",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "Google AI Professional"
+      ],
+      "min_experience_years": 10,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal QA Tester in the E-commerce sector, you will spearhead the integration of Jira, SQL, Confluence into our core ecosystem. With 10 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Google AI Professional benchmarks. You will collaborate with cross-functional teams to deploy Full Stack Java frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 1900000
+    },
+    "date_posted": "2026-04-07"
+  },
+  {
+    "job_id": "JOB-0051",
+    "portal": "Indeed",
+    "title": "Data Analytics",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Python",
+        "SQL",
+        "Gemini",
+        "Confluence"
+      ],
+      "certifications": [
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 7,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Associate Data Analytics, you will be responsible for the end-to-end lifecycle of products powered by Playwright, Python, SQL. Leveraging your 7 years of expertise and Oracle SQL Associate background, you will design robust systems using Confluence. You are expected to drive innovation through Playwright, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Python to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3000000
+    },
+    "date_posted": "2026-04-06"
+  },
+  {
+    "job_id": "JOB-0052",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Fintech",
+    "company": "Fintech Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Oracle Database",
+        "AI"
+      ],
+      "certifications": [],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Associate Software Engineer in the Fintech sector, you will spearhead the integration of Microservices, Oracle Database, AI into our core ecosystem. With 1 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3900000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0053",
+    "portal": "Indeed",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Global",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Jira",
+        "Microservices",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PCEP"
+      ],
+      "min_experience_years": 4,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Associate Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by Python, Jira, Microservices. Leveraging your 4 years of expertise and PCEP background, you will design robust systems using LangGraph. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Jira to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 3400000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0054",
+    "portal": "LinkedIn",
+    "title": "Data Analytics",
+    "hierarchy": "Associate",
+    "industry": "Fintech",
+    "company": "Fintech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "SQL",
+        "Full Stack Java",
+        "AI"
+      ],
+      "certifications": [
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 11,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Associate Data Analytics, you will be responsible for the end-to-end lifecycle of products powered by SQL, Full Stack Java, AI. Leveraging your 11 years of expertise and Oracle SQL Associate background, you will design robust systems using AI. You are expected to drive innovation through SQL, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Full Stack Java to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 1900000
+    },
+    "date_posted": "2026-03-31"
+  },
+  {
+    "job_id": "JOB-0055",
+    "portal": "Indeed",
+    "title": "QA Lead",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Full Stack Java",
+        "AI",
+        "Jira"
+      ],
+      "certifications": [
+        "PMP",
+        "IBM Generative AI",
+        "Spring Certified"
+      ],
+      "min_experience_years": 7,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead QA Lead in the EdTech sector, you will spearhead the integration of Prompt Engineering, Full Stack Java, AI into our core ecosystem. With 7 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Jira frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 1600000
+    },
+    "date_posted": "2026-03-27"
+  },
+  {
+    "job_id": "JOB-0056",
+    "portal": "Internshala",
+    "title": "Technical Architect",
+    "hierarchy": "Lead",
+    "industry": "Automotive",
+    "company": "Automotive Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Oracle Database",
+        "Python",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "PMP",
+        "Oracle DBA"
+      ],
+      "min_experience_years": 1,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Lead Technical Architect, you will be responsible for the end-to-end lifecycle of products powered by LangChain, Oracle Database, Python. Leveraging your 1 years of expertise and PMP background, you will design robust systems using Full Stack Java. You are expected to drive innovation through LangChain, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Oracle Database to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-18"
+  },
+  {
+    "job_id": "JOB-0057",
+    "portal": "Indeed",
+    "title": "Release Lead",
+    "hierarchy": "Junior",
+    "industry": "E-commerce",
+    "company": "E-commerce Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Agentic AI",
+        "LangChain",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 11,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our E-commerce division as a Junior Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Prompt Engineering, Agentic AI, LangChain. Leveraging your 11 years of expertise and PMP background, you will design robust systems using LangGraph. You are expected to drive innovation through Prompt Engineering, ensuring all deliverables meet the rigorous quality standards of the E-commerce market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Agentic AI to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 2500000
+    },
+    "date_posted": "2026-03-17"
+  },
+  {
+    "job_id": "JOB-0058",
+    "portal": "Internshala",
+    "title": "Technical Lead",
+    "hierarchy": "Principal",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Confluence",
+        "AI",
+        "SQL"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP"
+      ],
+      "min_experience_years": 3,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Principal Technical Lead in the E-commerce sector, you will spearhead the integration of Python, Confluence, AI into our core ecosystem. With 3 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy SQL frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Python will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3600000
+    },
+    "date_posted": "2026-04-06"
+  },
+  {
+    "job_id": "JOB-0059",
+    "portal": "Naukri",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Senior",
+    "industry": "Fintech",
+    "company": "Fintech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Confluence",
+        "Playwright",
+        "Agentic AI",
+        "AI"
+      ],
+      "certifications": [
+        "LangChain Developer",
+        "Playwright SME"
+      ],
+      "min_experience_years": 13,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Senior Sr. Software Developer, you will be responsible for the end-to-end lifecycle of products powered by Microservices, Confluence, Playwright. Leveraging your 13 years of expertise and LangChain Developer background, you will design robust systems using AI. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Confluence to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 3400000
+    },
+    "date_posted": "2026-03-20"
+  },
+  {
+    "job_id": "JOB-0060",
+    "portal": "Indeed",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Associate",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "SQL",
+        "Agentic AI",
+        "Jira",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "LangChain Developer",
+        "Atlassian ACP"
+      ],
+      "min_experience_years": 4,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate Sr. Software Developer in the EdTech sector, you will spearhead the integration of SQL, Agentic AI, Jira into our core ecosystem. With 4 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Developer benchmarks. You will collaborate with cross-functional teams to deploy Full Stack Java frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in SQL will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2300000
+    },
+    "date_posted": "2026-03-12"
+  },
+  {
+    "job_id": "JOB-0061",
+    "portal": "Indeed",
+    "title": "Technical Lead",
+    "hierarchy": "Manager",
+    "industry": "E-commerce",
+    "company": "E-commerce Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Oracle Database",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "PMP",
+        "Spring Certified"
+      ],
+      "min_experience_years": 12,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our E-commerce division as a Manager Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Microservices, Oracle Database, Full Stack Java. Leveraging your 12 years of expertise and PMP background, you will design robust systems using Full Stack Java. You are expected to drive innovation through Microservices, ensuring all deliverables meet the rigorous quality standards of the E-commerce market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Oracle Database to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3800000
+    },
+    "date_posted": "2026-03-11"
+  },
+  {
+    "job_id": "JOB-0062",
+    "portal": "LinkedIn",
+    "title": "QA Lead",
+    "hierarchy": "Junior",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Microservices",
+        "Gemini",
+        "SQL",
+        "Prompt Engineering",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "PMP",
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 13,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Junior QA Lead in the Healthcare sector, you will spearhead the integration of Microservices, Gemini, SQL into our core ecosystem. With 13 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Agentic AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Microservices will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-19"
+  },
+  {
+    "job_id": "JOB-0063",
+    "portal": "Internshala",
+    "title": "Release Lead",
+    "hierarchy": "Lead",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Microservices",
+        "Python"
+      ],
+      "certifications": [
+        "PCAP",
+        "PMP"
+      ],
+      "min_experience_years": 14,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Lead Release Lead, you will be responsible for the end-to-end lifecycle of products powered by LangChain, Microservices, Python. Leveraging your 14 years of expertise and PCAP background, you will design robust systems using Python. You are expected to drive innovation through LangChain, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 3200000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0064",
+    "portal": "Indeed",
+    "title": "QA Lead",
+    "hierarchy": "Associate",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Full Stack Java",
+        "LangChain",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 8,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Associate QA Lead, you will be responsible for the end-to-end lifecycle of products powered by Python, Full Stack Java, LangChain. Leveraging your 8 years of expertise and PMP background, you will design robust systems using Agentic AI. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Full Stack Java to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2100000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0065",
+    "portal": "Naukri",
+    "title": "Release Lead",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "AI",
+        "Oracle Database"
+      ],
+      "certifications": [
+        "PMP",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 3,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Junior Release Lead in the Automotive sector, you will spearhead the integration of LangChain, AI, Oracle Database into our core ecosystem. With 3 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Oracle Database frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Automotive-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in LangChain will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-30"
+  },
+  {
+    "job_id": "JOB-0066",
+    "portal": "LinkedIn",
+    "title": "Technical Architect",
+    "hierarchy": "Principal",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "SQL",
+        "AI"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP",
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 12,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Technical Architect in the EdTech sector, you will spearhead the integration of Jira, SQL, AI into our core ecosystem. With 12 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 2600000
+    },
+    "date_posted": "2026-03-10"
+  },
+  {
+    "job_id": "JOB-0067",
+    "portal": "LinkedIn",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "Agentic AI",
+        "Python",
+        "AI"
+      ],
+      "certifications": [
+        "PCAP",
+        "IBM Generative AI"
+      ],
+      "min_experience_years": 4,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate Software Engineer in the Healthcare sector, you will spearhead the integration of Full Stack Java, Agentic AI, Python into our core ecosystem. With 4 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PCAP benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Full Stack Java will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 2100000
+    },
+    "date_posted": "2026-04-08"
+  },
+  {
+    "job_id": "JOB-0068",
+    "portal": "Indeed",
+    "title": "Technical Architect",
+    "hierarchy": "Associate",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "Full Stack Java",
+        "LangGraph",
+        "Confluence"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP"
+      ],
+      "min_experience_years": 10,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Associate Technical Architect in the E-commerce sector, you will spearhead the integration of Jira, Full Stack Java, LangGraph into our core ecosystem. With 10 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy Confluence frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3000000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0069",
+    "portal": "LinkedIn",
+    "title": "Data Analytics",
+    "hierarchy": "Associate",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Confluence",
+        "Playwright",
+        "Python",
+        "LangGraph",
+        "Microservices"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Associate Data Analytics, you will be responsible for the end-to-end lifecycle of products powered by Confluence, Playwright, Python. Leveraging your 1 years of expertise and Atlassian ACP background, you will design robust systems using Microservices. You are expected to drive innovation through Confluence, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Playwright to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2200000
+    },
+    "date_posted": "2026-04-08"
+  },
+  {
+    "job_id": "JOB-0070",
+    "portal": "Internshala",
+    "title": "Technical Architect",
+    "hierarchy": "Senior",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Global",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Jira",
+        "Confluence"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP"
+      ],
+      "min_experience_years": 9,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Senior Technical Architect, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Jira, Confluence. Leveraging your 9 years of expertise and Atlassian ACP background, you will design robust systems using Confluence. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Jira to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2200000
+    },
+    "date_posted": "2026-03-19"
+  },
+  {
+    "job_id": "JOB-0071",
+    "portal": "LinkedIn",
+    "title": "Scrum Master",
+    "hierarchy": "Senior",
+    "industry": "Healthcare",
+    "company": "Healthcare Global",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Oracle Database",
+        "Agentic AI",
+        "LangChain"
+      ],
+      "certifications": [
+        "ISTQB"
+      ],
+      "min_experience_years": 9,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior Scrum Master in the Healthcare sector, you will spearhead the integration of Playwright, Oracle Database, Agentic AI into our core ecosystem. With 9 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with ISTQB benchmarks. You will collaborate with cross-functional teams to deploy LangChain frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Playwright will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 1400000
+    },
+    "date_posted": "2026-03-13"
+  },
+  {
+    "job_id": "JOB-0072",
+    "portal": "LinkedIn",
+    "title": "Release Lead",
+    "hierarchy": "Manager",
+    "industry": "Automotive",
+    "company": "Automotive Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Python",
+        "Confluence",
+        "Oracle Database",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "LangChain Developer",
+        "PMP",
+        "Playwright SME"
+      ],
+      "min_experience_years": 3,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Manager Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Playwright, Python, Confluence. Leveraging your 3 years of expertise and LangChain Developer background, you will design robust systems using Agentic AI. You are expected to drive innovation through Playwright, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Python to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 3300000
+    },
+    "date_posted": "2026-03-31"
+  },
+  {
+    "job_id": "JOB-0073",
+    "portal": "Indeed",
+    "title": "Release Lead",
+    "hierarchy": "Principal",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Gemini",
+        "Python"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 9,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Principal Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Gemini, Python. Leveraging your 9 years of expertise and PMP background, you will design robust systems using Python. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Gemini to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1000000,
+      "max": 1900000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0074",
+    "portal": "Internshala",
+    "title": "Software Engineer",
+    "hierarchy": "Principal",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "LangGraph",
+        "Oracle Database",
+        "Full Stack Java",
+        "Python"
+      ],
+      "certifications": [
+        "OCP Java"
+      ],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Principal Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by LangGraph, Oracle Database, Full Stack Java. Leveraging your 1 years of expertise and OCP Java background, you will design robust systems using Python. You are expected to drive innovation through LangGraph, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Oracle Database to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 700000,
+      "max": 2700000
+    },
+    "date_posted": "2026-03-25"
+  },
+  {
+    "job_id": "JOB-0075",
+    "portal": "Naukri",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Agentic AI",
+        "Full Stack Java",
+        "Playwright"
+      ],
+      "certifications": [
+        "Spring Certified",
+        "Oracle DBA"
+      ],
+      "min_experience_years": 13,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Associate Sr. Software Developer in the Healthcare sector, you will spearhead the integration of Oracle Database, Agentic AI, Full Stack Java into our core ecosystem. With 13 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Spring Certified benchmarks. You will collaborate with cross-functional teams to deploy Playwright frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Oracle Database will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 700000,
+      "max": 2300000
+    },
+    "date_posted": "2026-03-12"
+  },
+  {
+    "job_id": "JOB-0076",
+    "portal": "Internshala",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Lead",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "LangChain",
+        "Gemini",
+        "Prompt Engineering",
+        "Microservices"
+      ],
+      "certifications": [],
+      "min_experience_years": 12,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Lead Sr. Software Developer, you will be responsible for the end-to-end lifecycle of products powered by Playwright, LangChain, Gemini. Leveraging your 12 years of expertise and relevant industry standards background, you will design robust systems using Microservices. You are expected to drive innovation through Playwright, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangChain to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 1600000
+    },
+    "date_posted": "2026-03-26"
+  },
+  {
+    "job_id": "JOB-0077",
+    "portal": "LinkedIn",
+    "title": "Release Lead",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "AI",
+        "Oracle Database",
+        "Prompt Engineering",
+        "LangChain"
+      ],
+      "certifications": [
+        "PMP",
+        "IBM Generative AI",
+        "Prompt Specialist",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 14,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate Release Lead in the Healthcare sector, you will spearhead the integration of AI, Oracle Database, Prompt Engineering into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy LangChain frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in AI will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 2800000
+    },
+    "date_posted": "2026-03-22"
+  },
+  {
+    "job_id": "JOB-0078",
+    "portal": "Indeed",
+    "title": "Sr. Software Developer",
+    "hierarchy": "Lead",
+    "industry": "E-commerce",
+    "company": "E-commerce Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Confluence",
+        "Full Stack Java",
+        "Agentic AI",
+        "LangGraph",
+        "LangChain"
+      ],
+      "certifications": [],
+      "min_experience_years": 14,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Lead Sr. Software Developer in the E-commerce sector, you will spearhead the integration of Confluence, Full Stack Java, Agentic AI into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy LangChain frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Confluence will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3800000
+    },
+    "date_posted": "2026-04-04"
+  },
+  {
+    "job_id": "JOB-0079",
+    "portal": "Indeed",
+    "title": "DevOps",
+    "hierarchy": "Associate",
+    "industry": "E-commerce",
+    "company": "E-commerce Global",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Gemini",
+        "Playwright",
+        "Agentic AI",
+        "AI"
+      ],
+      "certifications": [
+        "Google AI Professional"
+      ],
+      "min_experience_years": 15,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate DevOps in the E-commerce sector, you will spearhead the integration of Gemini, Playwright, Agentic AI into our core ecosystem. With 15 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Google AI Professional benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Gemini will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 2600000
+    },
+    "date_posted": "2026-04-04"
+  },
+  {
+    "job_id": "JOB-0080",
+    "portal": "Internshala",
+    "title": "Data Analytics",
+    "hierarchy": "Principal",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Jira",
+        "SQL"
+      ],
+      "certifications": [],
+      "min_experience_years": 11,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Data Analytics in the Automotive sector, you will spearhead the integration of Prompt Engineering, Jira, SQL into our core ecosystem. With 11 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy SQL frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Automotive-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2400000
+    },
+    "date_posted": "2026-04-01"
+  },
+  {
+    "job_id": "JOB-0081",
+    "portal": "Indeed",
+    "title": "Technical Lead",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Microservices",
+        "Prompt Engineering"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 1,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Junior Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Microservices, Prompt Engineering. Leveraging your 1 years of expertise and PMP background, you will design robust systems using Prompt Engineering. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 600000,
+      "max": 3000000
+    },
+    "date_posted": "2026-04-08"
+  },
+  {
+    "job_id": "JOB-0082",
+    "portal": "Indeed",
+    "title": "Scrum Master",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Global",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "AI",
+        "LangGraph"
+      ],
+      "certifications": [
+        "Spring Certified"
+      ],
+      "min_experience_years": 2,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Lead Scrum Master, you will be responsible for the end-to-end lifecycle of products powered by Full Stack Java, AI, LangGraph. Leveraging your 2 years of expertise and Spring Certified background, you will design robust systems using LangGraph. You are expected to drive innovation through Full Stack Java, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize AI to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 3600000
+    },
+    "date_posted": "2026-03-28"
+  },
+  {
+    "job_id": "JOB-0083",
+    "portal": "Naukri",
+    "title": "QA Lead",
+    "hierarchy": "Lead",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Prompt Engineering",
+        "Microservices",
+        "SQL",
+        "Full Stack Java",
+        "AI"
+      ],
+      "certifications": [
+        "PMP",
+        "Oracle SQL Associate"
+      ],
+      "min_experience_years": 14,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead QA Lead in the Automotive sector, you will spearhead the integration of Prompt Engineering, Microservices, SQL into our core ecosystem. With 14 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Automotive-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Prompt Engineering will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 3400000
+    },
+    "date_posted": "2026-04-01"
+  },
+  {
+    "job_id": "JOB-0084",
+    "portal": "Internshala",
+    "title": "DevOps",
+    "hierarchy": "Lead",
+    "industry": "EdTech",
+    "company": "EdTech Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangGraph",
+        "Microservices",
+        "Jira",
+        "AI"
+      ],
+      "certifications": [],
+      "min_experience_years": 3,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead DevOps in the EdTech sector, you will spearhead the integration of LangGraph, Microservices, Jira into our core ecosystem. With 3 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing EdTech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in LangGraph will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 2500000
+    },
+    "date_posted": "2026-03-21"
+  },
+  {
+    "job_id": "JOB-0085",
+    "portal": "Internshala",
+    "title": "QA Tester",
+    "hierarchy": "Senior",
+    "industry": "E-commerce",
+    "company": "E-commerce Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "LangGraph",
+        "Agentic AI"
+      ],
+      "certifications": [
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 2,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior QA Tester in the E-commerce sector, you will spearhead the integration of Full Stack Java, LangGraph, Agentic AI into our core ecosystem. With 2 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Specialist benchmarks. You will collaborate with cross-functional teams to deploy Agentic AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Full Stack Java will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3200000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0086",
+    "portal": "Naukri",
+    "title": "Technical Lead",
+    "hierarchy": "Senior",
+    "industry": "Fintech",
+    "company": "Fintech Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "LangChain",
+        "Python",
+        "Playwright",
+        "Confluence",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "PMP",
+        "OCP Java",
+        "Playwright SME",
+        "Atlassian ACP",
+        "LLM App Dev"
+      ],
+      "min_experience_years": 13,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior Technical Lead in the Fintech sector, you will spearhead the integration of LangChain, Python, Playwright into our core ecosystem. With 13 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Full Stack Java frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in LangChain will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 700000,
+      "max": 1400000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0087",
+    "portal": "Naukri",
+    "title": "QA Lead",
+    "hierarchy": "Junior",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Microservices",
+        "AI"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 7,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Junior QA Lead, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, Microservices, AI. Leveraging your 7 years of expertise and PMP background, you will design robust systems using AI. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Microservices to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2600000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0088",
+    "portal": "Naukri",
+    "title": "Technical Lead",
+    "hierarchy": "Associate",
+    "industry": "Automotive",
+    "company": "Automotive Labs",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Full Stack Java",
+        "Playwright",
+        "Confluence"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "PMP"
+      ],
+      "min_experience_years": 1,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Associate Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Full Stack Java, Playwright, Confluence. Leveraging your 1 years of expertise and Atlassian ACP background, you will design robust systems using Confluence. You are expected to drive innovation through Full Stack Java, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Playwright to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2400000
+    },
+    "date_posted": "2026-03-27"
+  },
+  {
+    "job_id": "JOB-0089",
+    "portal": "LinkedIn",
+    "title": "DevOps",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Global",
+    "location": {
+      "city": "Kochi",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "AI",
+        "Python",
+        "LangGraph",
+        "Oracle Database",
+        "SQL"
+      ],
+      "certifications": [
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 13,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Associate DevOps in the Healthcare sector, you will spearhead the integration of AI, Python, LangGraph into our core ecosystem. With 13 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with LangChain Specialist benchmarks. You will collaborate with cross-functional teams to deploy SQL frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in AI will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 800000,
+      "max": 2300000
+    },
+    "date_posted": "2026-03-12"
+  },
+  {
+    "job_id": "JOB-0090",
+    "portal": "Indeed",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "SQL",
+        "Full Stack Java",
+        "Prompt Engineering"
+      ],
+      "certifications": [
+        "Prompt Specialist"
+      ],
+      "min_experience_years": 15,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Associate Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by Oracle Database, SQL, Full Stack Java. Leveraging your 15 years of expertise and Prompt Specialist background, you will design robust systems using Prompt Engineering. You are expected to drive innovation through Oracle Database, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize SQL to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 800000,
+      "max": 2900000
+    },
+    "date_posted": "2026-03-20"
+  },
+  {
+    "job_id": "JOB-0091",
+    "portal": "Indeed",
+    "title": "Release Lead",
+    "hierarchy": "Junior",
+    "industry": "EdTech",
+    "company": "EdTech Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "LangChain",
+        "Agentic AI",
+        "Jira"
+      ],
+      "certifications": [
+        "LangChain Developer",
+        "PMP",
+        "Atlassian ACP"
+      ],
+      "min_experience_years": 9,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "Joining our EdTech division as a Junior Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Python, LangChain, Agentic AI. Leveraging your 9 years of expertise and LangChain Developer background, you will design robust systems using Jira. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the EdTech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangChain to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3300000
+    },
+    "date_posted": "2026-03-19"
+  },
+  {
+    "job_id": "JOB-0092",
+    "portal": "Naukri",
+    "title": "Technical Architect",
+    "hierarchy": "Principal",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Jira",
+        "LangChain",
+        "Confluence"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 15,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Technical Architect in the Cybersecurity sector, you will spearhead the integration of Oracle Database, Jira, LangChain into our core ecosystem. With 15 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy Confluence frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Cybersecurity-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Oracle Database will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 900000,
+      "max": 2800000
+    },
+    "date_posted": "2026-04-06"
+  },
+  {
+    "job_id": "JOB-0093",
+    "portal": "LinkedIn",
+    "title": "QA Tester",
+    "hierarchy": "Associate",
+    "industry": "Automotive",
+    "company": "Automotive Global",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "LangGraph",
+        "Gemini",
+        "LangChain",
+        "AI"
+      ],
+      "certifications": [
+        "LLM App Dev"
+      ],
+      "min_experience_years": 2,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Automotive division as a Associate QA Tester, you will be responsible for the end-to-end lifecycle of products powered by Playwright, LangGraph, Gemini. Leveraging your 2 years of expertise and LLM App Dev background, you will design robust systems using AI. You are expected to drive innovation through Playwright, ensuring all deliverables meet the rigorous quality standards of the Automotive market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangGraph to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 900000,
+      "max": 1600000
+    },
+    "date_posted": "2026-03-24"
+  },
+  {
+    "job_id": "JOB-0094",
+    "portal": "Naukri",
+    "title": "Release Lead",
+    "hierarchy": "Associate",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Python",
+        "Jira",
+        "Full Stack Java",
+        "Gemini"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 10,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Healthcare division as a Associate Release Lead, you will be responsible for the end-to-end lifecycle of products powered by Python, Jira, Full Stack Java. Leveraging your 10 years of expertise and PMP background, you will design robust systems using Gemini. You are expected to drive innovation through Python, ensuring all deliverables meet the rigorous quality standards of the Healthcare market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Jira to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-16"
+  },
+  {
+    "job_id": "JOB-0095",
+    "portal": "Indeed",
+    "title": "Scrum Master",
+    "hierarchy": "Principal",
+    "industry": "Fintech",
+    "company": "Fintech Labs",
+    "location": {
+      "city": "Bangalore",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "SQL",
+        "Microservices",
+        "Full Stack Java"
+      ],
+      "certifications": [
+        "AWS Solutions Architect"
+      ],
+      "min_experience_years": 2,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Principal Scrum Master in the Fintech sector, you will spearhead the integration of Playwright, SQL, Microservices into our core ecosystem. With 2 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with AWS Solutions Architect benchmarks. You will collaborate with cross-functional teams to deploy Full Stack Java frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Fintech-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Playwright will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 700000,
+      "max": 3500000
+    },
+    "date_posted": "2026-03-13"
+  },
+  {
+    "job_id": "JOB-0096",
+    "portal": "Naukri",
+    "title": "Software Engineer",
+    "hierarchy": "Associate",
+    "industry": "Fintech",
+    "company": "Fintech Hub",
+    "location": {
+      "city": "Bangalore",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "Playwright",
+        "Jira",
+        "AI",
+        "LangGraph"
+      ],
+      "certifications": [
+        "LangChain Developer"
+      ],
+      "min_experience_years": 1,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Fintech division as a Associate Software Engineer, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, Playwright, Jira. Leveraging your 1 years of expertise and LangChain Developer background, you will design robust systems using LangGraph. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Fintech market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize Playwright to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3700000
+    },
+    "date_posted": "2026-03-15"
+  },
+  {
+    "job_id": "JOB-0097",
+    "portal": "Internshala",
+    "title": "Technical Lead",
+    "hierarchy": "Junior",
+    "industry": "Cybersecurity",
+    "company": "Cybersecurity Hub",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Agentic AI",
+        "LangGraph",
+        "Jira",
+        "Gemini",
+        "LangChain"
+      ],
+      "certifications": [
+        "PMP"
+      ],
+      "min_experience_years": 8,
+      "education": "MCA"
+    },
+    "responsibilities_text": "Joining our Cybersecurity division as a Junior Technical Lead, you will be responsible for the end-to-end lifecycle of products powered by Agentic AI, LangGraph, Jira. Leveraging your 8 years of expertise and PMP background, you will design robust systems using LangChain. You are expected to drive innovation through Agentic AI, ensuring all deliverables meet the rigorous quality standards of the Cybersecurity market. You will participate in sprint planning, conduct deep-dive technical reviews, and utilize LangGraph to solve complex bottlenecks. This role demands a proactive approach to evolving technologies like Agentic AI and Microservices to maintain our competitive edge.",
+    "compensation": {
+      "min": 1200000,
+      "max": 2700000
+    },
+    "date_posted": "2026-04-02"
+  },
+  {
+    "job_id": "JOB-0098",
+    "portal": "LinkedIn",
+    "title": "QA Tester",
+    "hierarchy": "Senior",
+    "industry": "E-commerce",
+    "company": "E-commerce Hub",
+    "location": {
+      "city": "Kochi",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Oracle Database",
+        "Gemini",
+        "Jira"
+      ],
+      "certifications": [
+        "Atlassian ACP",
+        "Google AI Professional"
+      ],
+      "min_experience_years": 15,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Senior QA Tester in the E-commerce sector, you will spearhead the integration of Oracle Database, Gemini, Jira into our core ecosystem. With 15 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with Atlassian ACP benchmarks. You will collaborate with cross-functional teams to deploy Jira frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Oracle Database will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 600000,
+      "max": 1900000
+    },
+    "date_posted": "2026-03-09"
+  },
+  {
+    "job_id": "JOB-0099",
+    "portal": "Internshala",
+    "title": "QA Lead",
+    "hierarchy": "Lead",
+    "industry": "E-commerce",
+    "company": "E-commerce Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Remote"
+    },
+    "requirements": {
+      "skills": [
+        "Jira",
+        "Oracle Database",
+        "LangGraph"
+      ],
+      "certifications": [
+        "PMP",
+        "Oracle DBA",
+        "LangChain Specialist"
+      ],
+      "min_experience_years": 6,
+      "education": "MCA"
+    },
+    "responsibilities_text": "As a Lead QA Lead in the E-commerce sector, you will spearhead the integration of Jira, Oracle Database, LangGraph into our core ecosystem. With 6 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with PMP benchmarks. You will collaborate with cross-functional teams to deploy LangGraph frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing E-commerce-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Jira will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1100000,
+      "max": 3400000
+    },
+    "date_posted": "2026-03-10"
+  },
+  {
+    "job_id": "JOB-0100",
+    "portal": "Indeed",
+    "title": "DevOps",
+    "hierarchy": "Principal",
+    "industry": "Healthcare",
+    "company": "Healthcare Labs",
+    "location": {
+      "city": "Remote",
+      "type": "Hybrid"
+    },
+    "requirements": {
+      "skills": [
+        "Playwright",
+        "Python",
+        "AI"
+      ],
+      "certifications": [],
+      "min_experience_years": 3,
+      "education": "B.Tech"
+    },
+    "responsibilities_text": "As a Principal DevOps in the Healthcare sector, you will spearhead the integration of Playwright, Python, AI into our core ecosystem. With 3 years of experience, your primary mandate involves architecting scalable solutions while maintaining compliance with relevant industry standards benchmarks. You will collaborate with cross-functional teams to deploy AI frameworks, ensuring high performance and security. Daily tasks include mentoring junior talent, optimizing Healthcare-specific workflows, and leveraging tools like Jira for Agile delivery. Your expertise in Playwright will be pivotal in driving our digital transformation and achieving operational excellence in a fast-paced environment.",
+    "compensation": {
+      "min": 1000000,
+      "max": 3800000
+    },
+    "date_posted": "2026-03-11"
+  }
+]

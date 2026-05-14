@@ -1,0 +1,41 @@
+{
+    "full_name": "RAJESH K. NAIR",
+    "contact_info": {
+        "email": "rajesh.nair.dev@example.in",
+        "phone": "+91 98470 12345",
+        "current_location": "Kochi, Kerala"
+    },
+    "total_years_exp": 14,
+    "top_skills": [
+        "Agentic AI",
+        "Full Stack Java",
+        "Microservices",
+        "LangChain",
+        "LangGraph",
+        "Prompt Engineering",
+        "Gemini Pro Integration",
+        "Java (JDK 17/21)",
+        "Python",
+        "AWS",
+        "Kubernetes",
+        "Docker"
+    ],
+    "current_role": {
+        "title": "Manager & Technical Lead",
+        "company": "Tata Consultancy Services (TCS)"
+    },
+    "domain_expertise": [
+        "Healthcare IT",
+        "Clinical Ecosystems",
+        "Hospital Information Management System (HIMS)"
+    ],
+    "certifications": [
+        "Generative AI for Software Engineers \u2013 DeepLearning.AI"
+    ],
+    "key_achievements": [
+        "Led the backend development of a robust Hospital Information Management System (HIMS) using Java and Spring Framework",
+        "Mapped and optimized healthcare-specific workflows, ensuring seamless data exchange between laboratory and pharmacy modules",
+        "Successfully upskilled 10+ junior developers in modern Java standards through weekly technical workshops",
+        "Developed Project 'Ayu-Gen', an autonomous agent-based system for summarizing clinical notes using Agentic AI"
+    ]
+}
